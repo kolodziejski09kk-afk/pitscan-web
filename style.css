@@ -83,6 +83,13 @@ nav.site a:hover, nav.site a[aria-current="page"] { color: var(--text); backgrou
   color: var(--text-dim); font-size: 18px; font-weight: 700;
   cursor: not-allowed; user-select: none;
 }
+/* Enlace a Google Play (la app ya está publicada). */
+a.play-btn {
+  color: var(--text); text-decoration: none; cursor: pointer;
+  transition: border-color .15s, transform .15s;
+}
+a.play-btn:hover, a.play-btn:focus-visible { border-color: #22d3ee; transform: translateY(-1px); }
+a.play-btn small { color: #22c55e; }
 .play-btn svg { width: 26px; height: 26px; flex: none; }
 .play-btn small { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber); }
 .play-btn .txt { text-align: left; line-height: 1.2; }
